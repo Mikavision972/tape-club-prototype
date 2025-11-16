@@ -1,0 +1,16 @@
+{
+  "name": "tape-club-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:mobile": "cd apps/mobile && expo start",
+    "dev:web": "cd apps/web && next dev",
+    "lint": "echo \"add your linter setup\""
+  }
+}
+
+

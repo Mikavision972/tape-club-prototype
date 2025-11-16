@@ -1,0 +1,14 @@
+{
+  "extends": "../../packages/shared/tsconfig.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": ["expo-router"],
+    "baseUrl": ".",
+    "paths": {
+      "@tape-club/shared": ["../../packages/shared/src"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx"]
+}
+
+
